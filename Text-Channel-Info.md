@@ -1,0 +1,1 @@
+This is a place that we talk about updates to the amenities offered by the server
